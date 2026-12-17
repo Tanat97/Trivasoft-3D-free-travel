@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trivasoft — Interactive 3D Real Estate Experience</title>
+<meta name="claude:search" content="Azerbaijani-language landing page for an interactive 3D virtual tour product for residential real estate developers. Visitors read how the system works, switch between screenshots of a 3D building, floor plan and apartment rooms, compare it with traditional presentations, read an FAQ and fill in a contact form. Dark navy and turquoise SaaS-style product site, similar to a premium proptech landing page.">
+<meta name="description" content="Trivasoft Interactive 3D Real Estate Experience — MTK və developerlər üçün: alıcılarınıza yaşayış kompleksinizi evdən çıxmadan, interaktiv 3D mühitdə kəşf etmək imkanı verin.">
+<meta property="og:title" content="Alıcılarınıza premium xidmət: layihənizi evdən çıxmadan kəşf etsinlər — Trivasoft">
+<meta property="og:description" content="Daşınmaz əmlak layihələri üçün interaktiv 3D virtual tur sistemi.">
+<meta name="theme-color" content="#0E1F3D">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--navy:#0E1F3D;--navy2:#0A1730;--deep:#071226;--tq:#00C2B2;--tq2:#19D3FF;--mint:#08F0A8;--white:#FFFFFF;--mist:#F4F6F8;--ink:#0E1F3D;--mute:#56647A;--line:#E2E7EE;--grad:linear-gradient(135deg,#08F0A8,#19D3FF);--r:18px;--h:'Inter Tight','Inter',system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--white);color:var(--ink);font:16.5px/1.6 Inter,system-ui,-apple-system,'Segoe UI',sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--h);line-height:1.08;margin:0;letter-spacing:-.02em;font-weight:700}
+h2{font-size:clamp(30px,4.2vw,48px);max-width:20ch}
+h3{font-size:19px;letter-spacing:-.01em;font-weight:600;line-height:1.25}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(18px,4vw,40px)}
+section{padding:clamp(72px,10vw,128px) 0}
+.dark{background:var(--navy);color:#fff}
+.deep{background:var(--deep);color:#fff}
+.mist{background:var(--mist)}
+.lead{font-size:clamp(17px,1.6vw,19px);color:var(--mute);max-width:62ch;margin-top:18px}
+.dark .lead,.deep .lead{color:#A9B6CB}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--tq);margin-bottom:16px}
+.kicker::before{content:"";width:18px;height:2px;background:var(--grad);border-radius:2px}
+.head{margin-bottom:clamp(36px,5vw,56px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:999px;font:600 15.5px/1 Inter,sans-serif;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s}
+.btn:hover{transform:translateY(-1px)}
+.btn.pri{background:var(--grad);color:var(--deep);box-shadow:0 8px 28px -8px rgba(8,240,168,.55)}
+.btn.sec{border-color:rgba(255,255,255,.28);color:#fff}
+.btn.sec:hover{background:rgba(255,255,255,.08)}
+.btn.out{border-color:var(--line);color:var(--ink);background:#fff}
+.btn svg{width:18px;height:18px}
+:focus-visible{outline:3px solid var(--tq);outline-offset:3px;border-radius:6px}
+
+/* header */
+.top{position:sticky;top:0;z-index:50;background:rgba(7,18,38,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.07)}
+.top .wrap{display:flex;align-items:center;gap:28px;height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;font:700 23px/1 var(--h);letter-spacing:-.03em}
+.logo svg{width:28px;height:30px}
+.top nav{display:flex;gap:4px;margin-left:auto}
+.top nav a{color:#C3CDDC;text-decoration:none;font-size:14.5px;font-weight:500;padding:10px 12px;border-radius:8px}
+.top nav a:hover{color:#fff;background:rgba(255,255,255,.06)}
+.top .btn{min-height:42px;padding:0 18px;font-size:14.5px}
+.burger{display:none;margin-left:auto;width:44px;height:44px;border:0;background:transparent;color:#fff;cursor:pointer}
+@media(max-width:1020px){.top nav{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;background:var(--deep);padding:10px 18px 20px;border-bottom:1px solid rgba(255,255,255,.08)}.top nav.open{display:flex}.top nav a{padding:14px 8px;font-size:16px}.burger{display:block}.top .btn{display:none}}
+
+/* hero */
+.hero{background:radial-gradient(1000px 520px at 78% 10%,rgba(25,211,255,.16),transparent 60%),radial-gradient(800px 500px at 0% 100%,rgba(8,240,168,.10),transparent 60%),var(--deep);color:#fff;padding:clamp(48px,7vw,88px) 0 clamp(56px,7vw,96px);overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:clamp(32px,5vw,64px);align-items:center}
+.hero h1{font-size:clamp(38px,5.4vw,64px);line-height:1.03;letter-spacing:-.03em}
+.hero .lead{margin-top:22px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.badge{display:inline-flex;align-items:center;gap:10px;padding:7px 14px 7px 8px;border:1px solid rgba(255,255,255,.12);border-radius:999px;font-size:13.5px;color:#C3CDDC;margin-bottom:26px;background:rgba(255,255,255,.03)}
+.badge b{background:var(--grad);color:var(--deep);font-weight:700;font-size:12px;padding:3px 9px;border-radius:999px}
+.frame{position:relative;border-radius:16px;background:#0D1B33;border:1px solid rgba(255,255,255,.1);box-shadow:0 40px 90px -30px rgba(0,0,0,.7),0 0 0 1px rgba(25,211,255,.06);overflow:hidden}
+.bar{display:flex;align-items:center;gap:7px;height:36px;padding:0 14px;background:#0B172C;border-bottom:1px solid rgba(255,255,255,.07)}
+.bar i{width:10px;height:10px;border-radius:50%;background:#26354F}
+.bar span{margin-left:12px;font-size:12.5px;color:#8C9AB2;background:#12223D;padding:4px 12px;border-radius:6px;flex:1;max-width:260px}
+.frame img{aspect-ratio:8/5;width:100%;object-fit:cover}
+.chip{position:absolute;display:flex;align-items:center;gap:10px;background:rgba(7,18,38,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:10px 14px;font-size:13.5px;color:#fff;box-shadow:0 12px 30px -10px rgba(0,0,0,.6)}
+.chip small{display:block;color:#8C9AB2;font-size:12px}
+.chip .dot{width:30px;height:30px;border-radius:8px;background:var(--grad);display:grid;place-items:center;color:var(--deep);flex:none}
+.chip .dot svg{width:16px;height:16px}
+.chip.a{left:-14px;top:30%}
+.chip.b{right:-10px;bottom:14%}
+.hero-vis{position:relative;padding:0 8px}
+@media(max-width:900px){.hero-grid{grid-template-columns:minmax(0,1fr)}.chip.a{left:4px}.chip.b{right:4px}}@media(max-width:600px){.chip{display:none}}
+
+/* journey */
+.journey{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:clamp(44px,6vw,72px)}
+.step{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:14px;padding:10px;display:flex;flex-direction:column;gap:10px;position:relative}
+.step img{border-radius:9px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.step div{padding:2px 6px 6px;font-size:14px;color:#A9B6CB}
+.step b{display:block;color:#fff;font:600 15.5px/1.3 var(--h)}
+.step:not(:last-child)::after{content:"";position:absolute;right:-12px;top:42%;width:10px;height:10px;border-top:2px solid var(--tq);border-right:2px solid var(--tq);transform:rotate(45deg);z-index:2}
+@media(max-width:760px){.journey{grid-template-columns:repeat(2,minmax(0,1fr))}.step::after{display:none}}
+
+/* problem */
+.prob{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.prob article{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px 24px}
+.prob .ic{width:44px;height:44px;border-radius:12px;background:#FFF1EE;color:#D2503A;display:grid;place-items:center;margin-bottom:18px}
+.prob p{color:var(--mute);font-size:15.5px;margin-top:8px}
+@media(max-width:1000px){.prob{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.prob{grid-template-columns:minmax(0,1fr)}}
+.ic svg{width:22px;height:22px}
+
+/* solution / viewer */
+.sol{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,5vw,64px);align-items:center}
+.tabs{display:flex;flex-direction:column;gap:8px;margin-top:30px}
+.tab{display:grid;grid-template-columns:40px 1fr;gap:14px;align-items:start;text-align:left;width:100%;padding:16px 18px;border-radius:14px;border:1px solid var(--line);background:#fff;cursor:pointer;font:inherit;color:inherit;transition:border-color .2s,box-shadow .2s}
+.tab .n{width:40px;height:40px;border-radius:11px;background:var(--mist);display:grid;place-items:center;font:700 15px var(--h);color:var(--navy)}
+.tab b{font:600 16.5px/1.3 var(--h);display:block}
+.tab span{font-size:14.5px;color:var(--mute);display:block;margin-top:3px}
+.tab[aria-selected=true]{border-color:var(--tq);box-shadow:0 10px 30px -14px rgba(0,194,178,.55)}
+.tab[aria-selected=true] .n{background:var(--grad);color:var(--deep)}
+.viewer .frame img{transition:opacity .35s}
+.note{font-size:13px;color:var(--mute);margin-top:14px}
+.dark .note,.deep .note{color:#8C9AB2}
+@media(max-width:900px){.sol{grid-template-columns:minmax(0,1fr)}.viewer{order:-1}}
+
+/* how */
+.how{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;counter-reset:s}
+.how li{list-style:none;padding:28px 24px;border-radius:var(--r);background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.09);position:relative}
+.how li::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--grad);color:var(--deep);font:700 17px var(--h);margin-bottom:22px}
+.how p{color:#A9B6CB;font-size:15px;margin-top:10px}
+.how .tag{display:inline-block;margin-top:16px;font-size:12.5px;color:var(--tq);border:1px solid rgba(0,194,178,.35);padding:4px 10px;border-radius:999px}
+.how{padding:0;margin:0}
+.how-line{height:2px;background:linear-gradient(90deg,var(--mint),var(--tq2),transparent);margin:0 0 28px;border-radius:2px;opacity:.6}
+@media(max-width:960px){.how{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.how{grid-template-columns:minmax(0,1fr)}}
+
+/* features */
+.feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px;transition:transform .25s,box-shadow .25s,border-color .25s}
+.card:hover{transform:translateY(-3px);box-shadow:0 22px 44px -26px rgba(14,31,61,.35);border-color:#CFE9E6}
+.card .ic{width:48px;height:48px;border-radius:13px;background:linear-gradient(135deg,rgba(8,240,168,.16),rgba(25,211,255,.16));color:#00A89A;display:grid;place-items:center;margin-bottom:20px}
+.card p{color:var(--mute);font-size:15.5px;margin-top:8px}
+.card .en{font-size:12.5px;color:#8995A8;font-weight:500;display:block;margin-bottom:4px}
+.card.big{grid-column:span 2;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:24px;align-items:center;padding:12px 12px 12px 26px;background:var(--navy);color:#fff;border-color:var(--navy)}
+.card.big p{color:#A9B6CB}
+.card.big img{border-radius:12px;aspect-ratio:8/5;object-fit:cover}
+.card.big .en{color:#7F8EA8}
+@media(max-width:1000px){.feat{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.feat{grid-template-columns:minmax(0,1fr)}.card.big{grid-column:auto;grid-template-columns:minmax(0,1fr);padding:22px}}
+.opt{margin-top:28px;border:1.5px dashed #BFCAD8;border-radius:var(--r);padding:clamp(24px,3vw,36px);background:var(--mist)}
+.opt-head{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:flex-end;justify-content:space-between;margin-bottom:22px}
+.opt-head p{color:var(--mute);max-width:60ch;font-size:15.5px;margin-top:6px}
+.pill{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:#8A5A00;background:#FFF4DB;border:1px solid #F3D99A;padding:6px 12px;border-radius:999px}
+.opts{display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:0}
+.opts li{list-style:none;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:15px;display:flex;align-items:center;gap:9px}
+.opts li::before{content:"+";font-weight:700;color:var(--tq)}
+
+/* experience */
+.exp{background:radial-gradient(900px 500px at 50% 0%,rgba(0,194,178,.14),transparent 65%),var(--deep);color:#fff}
+.exp .head{text-align:center;display:flex;flex-direction:column;align-items:center}
+.exp h2{max-width:22ch}
+.exp .lead{margin-inline:auto}
+.stage{position:relative;border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.1);box-shadow:0 50px 120px -40px rgba(0,0,0,.8)}
+.stage img{width:100%;aspect-ratio:8/5;object-fit:cover;transition:opacity .4s}
+.stage .ov{padding:clamp(16px,2.6vw,26px) clamp(16px,3vw,32px);display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;background:#0D1B33;border-top:1px solid rgba(255,255,255,.08)}
+.stage .room{font:700 clamp(24px,3.4vw,40px)/1 var(--h)}
+.stage .room small{display:block;font:500 13px Inter,system-ui,sans-serif;color:#A9B6CB;margin-bottom:8px}
+.rooms{display:flex;flex-wrap:wrap;gap:8px}
+.rooms button{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid rgba(255,255,255,.22);background:rgba(7,18,38,.6);color:#fff;font:600 14.5px Inter,system-ui,sans-serif;cursor:pointer;backdrop-filter:blur(6px)}
+.rooms button[aria-pressed=true]{background:var(--grad);color:var(--deep);border-color:transparent}
+.hint{position:absolute;top:16px;right:16px;font-size:13px;background:rgba(7,18,38,.7);border:1px solid rgba(255,255,255,.14);padding:8px 12px;border-radius:10px;color:#D6DEEA;display:flex;gap:8px;align-items:center}
+.hint svg{width:16px;height:16px}
+.path{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:22px}
+.path div{border-top:2px solid rgba(255,255,255,.12);padding-top:14px;font-size:14.5px;color:#A9B6CB}
+.path b{display:block;color:#fff;font:600 16px var(--h);margin-bottom:4px}
+.path div.on{border-color:var(--tq)}
+.exp .ctas{justify-content:center}
+@media(max-width:700px){.path{grid-template-columns:repeat(2,minmax(0,1fr))}.hint{display:none}}
+
+/* benefits */
+.ben{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(32px,5vw,72px)}
+.ben-list{display:grid;gap:0}
+.ben-list article{display:grid;grid-template-columns:52px minmax(0,1fr);gap:18px;padding:24px 0;border-top:1px solid var(--line)}
+.ben-list article:last-child{border-bottom:1px solid var(--line)}
+.ben-list .ic{width:52px;height:52px;border-radius:14px;background:var(--navy);color:var(--tq);display:grid;place-items:center}
+.ben-list p{color:var(--mute);font-size:15.5px;margin-top:6px}
+.honest{margin-top:28px;padding:18px 20px;border-radius:14px;background:var(--mist);font-size:14.5px;color:var(--mute);display:flex;gap:12px}
+.honest svg{flex:none;width:20px;height:20px;color:var(--tq);margin-top:2px}
+.ben .sticky{position:sticky;top:100px;align-self:start}
+@media(max-width:900px){.ben{grid-template-columns:minmax(0,1fr)}.ben .sticky{position:static}}
+
+/* compare */
+.cmp{border-radius:22px;overflow:hidden;border:1px solid var(--line);background:#fff}
+.cmp-row{display:grid;grid-template-columns:minmax(0,1fr) 56px minmax(0,1fr);align-items:center;border-top:1px solid var(--line)}
+.cmp-row:first-child{border-top:0}
+.cmp-row>div{padding:20px clamp(16px,3vw,32px);font-size:16px}
+.cmp-row .l{color:var(--mute)}
+.cmp-row .r{background:linear-gradient(90deg,rgba(0,194,178,.07),rgba(25,211,255,.04));font-weight:600;color:var(--navy);height:100%;display:flex;align-items:center;gap:10px}
+.cmp-row .r svg{flex:none;width:18px;height:18px;color:var(--tq)}
+.cmp-row .m{display:grid;place-items:center;color:#B4BFCE;padding:0}
+.cmp-row .m svg{width:20px;height:20px}
+.cmp-row.h>div{font:600 14px Inter,system-ui,sans-serif;padding-top:18px;padding-bottom:18px;color:var(--mute)}
+.cmp-row.h .r{background:var(--navy);color:#fff}
+.cmp-foot{margin-top:18px;color:var(--mute);font-size:15px;max-width:72ch}
+@media(max-width:600px){.cmp-row{grid-template-columns:minmax(0,1fr) 30px minmax(0,1fr)}.cmp-row>div{font-size:14.5px;padding:16px 12px}}
+
+/* use cases */
+.uses{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.uses article{padding:24px 20px;border-radius:var(--r);background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.09)}
+.uses .ic{width:44px;height:44px;border-radius:12px;background:rgba(0,194,178,.14);color:var(--tq);display:grid;place-items:center;margin-bottom:18px}
+.uses p{color:#A9B6CB;font-size:14.5px;margin-top:8px}
+@media(max-width:1060px){.uses{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.uses{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:440px){.uses{grid-template-columns:minmax(0,1fr)}}
+
+/* tech process */
+.tech{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,5vw,72px)}
+.tl{padding:0;margin:0;position:relative}
+.tl li{list-style:none;display:grid;grid-template-columns:44px minmax(0,1fr);gap:18px;padding-bottom:26px;position:relative}
+.tl li::after{content:"";position:absolute;left:21px;top:44px;bottom:0;width:2px;background:var(--line)}
+.tl li:last-child::after{display:none}
+.tl .k{width:44px;height:44px;border-radius:50%;border:2px solid var(--tq);display:grid;place-items:center;font:700 14px var(--h);color:var(--navy);background:#fff;position:relative;z-index:1}
+.tl li:last-child .k{background:var(--grad);border-color:transparent}
+.tl b{font:600 17px/1.3 var(--h);display:block;padding-top:9px}
+.tl p{color:var(--mute);font-size:15px;margin-top:4px}
+.tech .sticky{position:sticky;top:100px;align-self:start}
+.tech .frame{margin-top:30px}
+@media(max-width:900px){.tech{grid-template-columns:minmax(0,1fr)}.tech .sticky{position:static}}
+
+/* faq */
+.faq{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(32px,5vw,72px)}
+details{border-bottom:1px solid var(--line)}
+details:first-of-type{border-top:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;align-items:center;padding:22px 0;font:600 17.5px/1.35 var(--h);min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";flex:none;width:30px;height:30px;border-radius:50%;background:var(--mist) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230E1F3D' stroke-width='2.2' stroke-linecap='round'%3E%3Cpath d='M12 6v12M6 12h12'/%3E%3C/svg%3E") center/16px no-repeat;transition:transform .25s}
+details[open] summary::after{transform:rotate(45deg);background-color:#D9F6F3}
+details .a{padding:0 50px 24px 0;color:var(--mute);font-size:15.5px}
+details .a p+p,details .a p+ul{margin-top:10px}
+details .a ul{margin:8px 0 0;padding-left:20px}
+@media(max-width:900px){.faq{grid-template-columns:minmax(0,1fr)}details .a{padding-right:0}}
+
+/* final cta + form */
+.final{background:radial-gradient(900px 520px at 85% 0%,rgba(25,211,255,.18),transparent 60%),radial-gradient(700px 520px at 0% 100%,rgba(8,240,168,.12),transparent 60%),var(--navy);color:#fff}
+.final-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:start}
+.final h2{max-width:18ch;font-size:clamp(32px,4.4vw,52px)}
+.final .ctas{margin-top:30px}
+.facts{margin-top:40px;display:grid;gap:12px}
+.facts div{display:flex;gap:12px;align-items:flex-start;color:#C3CDDC;font-size:15px}
+.facts svg{flex:none;width:20px;height:20px;color:var(--mint);margin-top:2px}
+form{background:#fff;color:var(--ink);border-radius:22px;padding:clamp(22px,3vw,36px);box-shadow:0 40px 90px -40px rgba(0,0,0,.6)}
+form h3{font-size:22px}
+form .sub{color:var(--mute);font-size:14.5px;margin-top:6px;margin-bottom:22px}
+.fg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.f{display:flex;flex-direction:column;gap:6px}
+.f.w{grid-column:1/-1}
+label{font-size:14px;font-weight:600}
+label .o{font-weight:400;color:var(--mute)}
+input,textarea{font:16px Inter,sans-serif;color:var(--ink);border:1px solid #D3DAE4;border-radius:12px;padding:13px 14px;min-height:48px;background:#fff;width:100%;transition:border-color .2s,box-shadow .2s}
+textarea{min-height:110px;resize:vertical}
+input:focus,textarea:focus{outline:0;border-color:var(--tq);box-shadow:0 0 0 4px rgba(0,194,178,.16)}
+input[aria-invalid=true],textarea[aria-invalid=true]{border-color:#D2503A}
+.err{font-size:13px;color:#C0412C;min-height:0}
+form .btn{width:100%;margin-top:20px;font-size:16px}
+.msg{margin-top:16px;border-radius:12px;padding:14px 16px;font-size:14.5px;display:none}
+.msg.show{display:block}
+.msg.warn{background:#FFF4DB;border:1px solid #F3D99A;color:#6B4700}
+.msg.ok{background:#E3FAF6;border:1px solid #9DE6DC;color:#035C53}
+.msg button{margin-top:10px;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid currentColor;background:transparent;color:inherit;font:600 14px Inter,system-ui,sans-serif;cursor:pointer}
+.priv{font-size:13px;color:var(--mute);margin-top:14px}
+@media(max-width:900px){.final-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.fg{grid-template-columns:minmax(0,1fr)}}
+
+footer{background:var(--deep);color:#8C9AB2;padding:44px 0;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 22px}
+footer a{text-decoration:none}
+footer a:hover{color:#fff}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}*{transition:none!important}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#08F0A8"/><stop offset="1" stop-color="#19D3FF"/></linearGradient>
+    <symbol id="mark" viewBox="0 0 228 240"><g fill="url(#lg)" stroke="url(#lg)" stroke-width="8" stroke-linejoin="round"><path d="M52 3H162L137 112H25Z"/><path d="M169 50H224L210 112H148Z"/><path d="M17 128H80L64 190H2Z"/><path d="M87 128H202L175 236H64Z"/></g></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 8.5v7l6-3.5z" fill="currentColor"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7.5v.01"/></g></symbol>
+    <symbol id="i-building" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M4 21V5l9-3v19M13 8l7 3v10M2 21h20M7 7h3M7 11h3M7 15h3M16 14h1M16 17h1"/></g></symbol>
+    <symbol id="i-360" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="12" rx="10" ry="4.5"/><path d="M12 7.5V3M9.5 5L12 2.5 14.5 5"/><path d="M16 15.8l2.2 2.2-2.2 2.2"/></g></symbol>
+    <symbol id="i-move" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M2 12h20M9 5l3-3 3 3M9 19l3 3 3-3M5 9l-3 3 3 3M19 9l3 3-3 3"/></g></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/><path d="M3 17.5l9 4.5 9-4.5" opacity=".55"/></g></symbol>
+    <symbol id="i-plan" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 11h8V3M11 15v6M15 11h6M15 11v4"/></g></symbol>
+    <symbol id="i-door" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M4 21h16M6 21V4a1 1 0 011-1h10a1 1 0 011 1v17"/><path d="M14 12h.01"/></g></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2c3 3.2 3 16.8 0 20M12 2c-3 3.2-3 16.8 0 20"/></g></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 8h20M9 12l-2.5 2.5L9 17M15 12l2.5 2.5L15 17"/></g></symbol>
+    <symbol id="i-present" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M12 16v4M8 20h8M8 12l3-3 2 2 3-3"/></g></symbol>
+    <symbol id="i-image" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="M21 15l-5-5L5 21"/></g></symbol>
+    <symbol id="i-video" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="14" height="14" rx="2"/><path d="M16 10l6-3v10l-6-3"/></g></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 01-11.6 7.1L3 21l1.9-6.4A8 8 0 1121 12z"/></g></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 17l.7 1.8 1.8.7-1.8.7L19 22l-.7-1.8-1.8-.7 1.8-.7z"/></g></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0113 0M16 4.6a3.5 3.5 0 010 6.8M21.5 20a6.5 6.5 0 00-4-6"/></g></symbol>
+    <symbol id="i-ad" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11v2a1 1 0 001 1h3l6 4V6L7 10H4a1 1 0 00-1 1zM17 8.5a5 5 0 010 7M19.5 6a8.5 8.5 0 010 12"/></g></symbol>
+    <symbol id="i-office" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V10l7-6 7 6v11M10 21v-5h4v5"/></g></symbol>
+    <symbol id="i-tablet" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><rect x="4" y="2" width="16" height="20" rx="2.5"/><path d="M11 18h2"/></g></symbol>
+    <symbol id="i-plane" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 13.5L3 11l1.5-1.5 8 .5 4.5-4.5a2 2 0 013 3L15.5 13l.5 8-1.5 1.5-2.5-7.5-3 3V21l-1.5 1-1-3.5L3 17.5l1-1.5h3z"/></g></symbol>
+    <symbol id="i-mouse" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><rect x="6" y="2" width="12" height="20" rx="6"/><path d="M12 6v4"/></g></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </defs>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Trivasoft — ana səhifə"><svg aria-hidden="true"><use href="#mark"/></svg>trivasoft</a>
+    <button class="burger" id="burger" aria-label="Menyunu aç" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" width="24" height="24"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+    <nav id="menu" aria-label="Əsas naviqasiya">
+      <a href="#hell">Həll</a>
+      <a href="#proses">Necə işləyir</a>
+      <a href="#funksiyalar">Funksiyalar</a>
+      <a href="#tecrube">Virtual gəzinti</a>
+      <a href="#muqayise">Müqayisə</a>
+      <a href="#suallar">Suallar</a>
+      <a href="#elaqe">Əlaqə</a>
+    </nav>
+    <a class="btn pri" href="https://demo2.trivasoft.az/" target="_blank" rel="noopener">Canlı Demo</a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero" aria-labelledby="h1">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="badge"><b>3D</b> Interactive 3D Real Estate Experience</span>
+        <h1 id="h1">Alıcılarınıza premium xidmət təklif edin: layihənizi evdən çıxmadan kəşf etsinlər.</h1>
+        <p class="lead">Trivasoft yaşayış kompleksinizin 3D modellərini interaktiv onlayn təqdimata çevirir. Potensial alıcılarınız binanı, mərtəbələri, mənzilləri və interyeri istənilən yerdən araşdırır — satış ofisinizə gəlməmişdən əvvəl layihənizi yaxından tanıyır.</p>
+        <div class="ctas">
+          <a class="btn pri" href="https://demo2.trivasoft.az/" target="_blank" rel="noopener"><svg><use href="#i-play"/></svg>Canlı Demo</a>
+          <a class="btn sec" href="#elaqe">Layihəm üçün müraciət et<svg><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+      <div class="hero-vis">
+        <div class="frame">
+          <div class="bar"><i></i><i></i><i></i><span>demo2.trivasoft.az</span></div>
+          <img src="img/building.jpg" width="800" height="500" alt="Demo layihə: yaşayış binasının interaktiv 3D modeli, axşam şəhər fonunda; aşağıda mərtəbə seçimi menyusu" fetchpriority="high">
+        </div>
+        <div class="chip a"><span class="dot"><svg><use href="#i-360"/></svg></span><span>Alıcınız binanı fırladır<small>istənilən bucaqdan, evdən çıxmadan</small></span></div>
+        <div class="chip b"><span class="dot"><svg><use href="#i-layers"/></svg></span><span>Mərtəbəni özü seçir<small>demo layihədə 12 mərtəbə</small></span></div>
+      </div>
+    </div>
+
+    <div class="journey" aria-label="Alıcınızın onlayn yolu">
+      <div class="step rv"><img src="img/building.jpg" width="800" height="500" alt="" loading="lazy"><div><b>Bina</b>Alıcı kompleksi 3D-də görür</div></div>
+      <div class="step rv"><img src="img/plan.jpg" width="800" height="500" alt="" loading="lazy"><div><b>Mərtəbə</b>Planı özü açır</div></div>
+      <div class="step rv"><img src="img/plan3d.jpg" width="800" height="500" alt="" loading="lazy"><div><b>Mənzil</b>Sahəsinə görə seçir</div></div>
+      <div class="step rv"><img src="img/living.jpg" width="800" height="500" alt="" loading="lazy"><div><b>Otaqlar</b>İçəridə gəzir</div></div>
+    </div>
+    <p class="note">Bütün görüntülər demo2.trivasoft.az demo layihəsindən götürülmüş ekran görüntüləridir.</p>
+  </div>
+</section>
+
+<!-- PROBLEM -->
+<section class="mist" id="problem" aria-labelledby="h-prob">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="kicker">Problem</span>
+      <h2 id="h-prob">Alıcılarınız layihənizi yaxından görmək üçün hələ də ofisə gəlməlidir.</h2>
+      <p class="lead">Render, video və plan layihənizi tanıtmaq üçün vacibdir. Amma alıcınızın “bu mənzildə yaşamaq necə olacaq?” sualına onlayn cavab vermirlər — o, ya satış ofisinə gəlməli, ya da təxəyyülünə güvənməli olur.</p>
+    </div>
+    <div class="prob">
+      <article class="rv"><div class="ic"><svg><use href="#i-image"/></svg></div><h3>Renderlər bir bucaq göstərir</h3><p>Saytınızdakı renderlər alıcıya məkanın yalnız əvvəlcədən seçilmiş görünüşünü göstərir.</p></article>
+      <article class="rv"><div class="ic"><svg><use href="#i-video"/></svg></div><h3>Videoda istiqaməti alıcı seçmir</h3><p>Alıcınız kameranın getdiyi yerə baxır; maraqlandığı küncə özü dönə bilmir.</p></article>
+      <article class="rv"><div class="ic"><svg><use href="#i-plan"/></svg></div><h3>Plan məkan hissi vermir</h3><p>Mərtəbə planı üzərində otaqların həcmini təsəvvür etmək alıcı üçün çətin ola bilər.</p></article>
+      <article class="rv"><div class="ic"><svg><use href="#i-plane"/></svg></div><h3>Məsafə maneəyə çevrilir</h3><p>Başqa şəhərdə və ya xaricdə yaşayan alıcı layihənizi yaxından görmək üçün səfər etməli olur.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- SOLUTION -->
+<section id="hell" aria-labelledby="h-sol">
+  <div class="wrap sol">
+    <div class="rv">
+      <span class="kicker">Həll</span>
+      <h2 id="h-sol">Layihənizi sadəcə göstərməyin. Müştərinizə onu kəşf etmək imkanı verin.</h2>
+      <p class="lead">Sizin hazır 3D modelləriniz vebdə işləyən interaktiv mühitə çevrilir. Alıcınız göndərdiyiniz linki telefonda və ya kompüterdə açır, binadan başlayır, mərtəbəni və mənzili seçir, sonra mənzilin daxilinə keçir — evdən çıxmadan.</p>
+      <div class="tabs" role="tablist" aria-label="Demo ekranları">
+        <button class="tab" role="tab" id="t0" aria-selected="true" aria-controls="vp" data-img="img/building.jpg" data-alt="Yaşayış binasının interaktiv 3D modeli"><span class="n">1</span><span><b>Alıcınız binanı araşdırır</b><span>Kompleksi fırladır, yaxınlaşdırır, ərazini nəzərdən keçirir.</span></span></button>
+        <button class="tab" role="tab" id="t1" aria-selected="false" aria-controls="vp" data-img="img/plan.jpg" data-alt="Mərtəbə 8 planı, yuxarıdan görünüş və mənzil siyahısı"><span class="n">2</span><span><b>Mərtəbəni özü açır</b><span>Mərtəbə planında mənzillərin yerləşməsini görür.</span></span></button>
+        <button class="tab" role="tab" id="t2" aria-selected="false" aria-controls="vp" data-img="img/plan3d.jpg" data-alt="Mərtəbə planının 3D görünüşü, mənzil adları və sahələri"><span class="n">3</span><span><b>Mənzilini seçir</b><span>Ad və sahə məlumatına baxır, 3D və üstdən görünüş arasında keçir.</span></span></button>
+        <button class="tab" role="tab" id="t3" aria-selected="false" aria-controls="vp" data-img="img/hall.jpg" data-alt="Mənzilin dəhlizindən yataq otağına baxış"><span class="n">4</span><span><b>Mənzilin içində gəzir</b><span>Dəhlizdən başlayaraq otaqlar arasında sərbəst hərəkət edir.</span></span></button>
+      </div>
+    </div>
+    <div class="viewer rv">
+      <div class="frame">
+        <div class="bar"><i></i><i></i><i></i><span>demo2.trivasoft.az</span></div>
+        <img id="vp" role="tabpanel" src="img/building.jpg" width="800" height="500" alt="Yaşayış binasının interaktiv 3D modeli" loading="lazy">
+      </div>
+      <p class="note">Demo layihədən ekran görüntüsü. Real təcrübə üçün <a href="https://demo2.trivasoft.az/" target="_blank" rel="noopener">canlı demonu açın</a>.</p>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="dark" id="proses" aria-labelledby="h-how">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="kicker">Necə işləyir</span>
+      <h2 id="h-how">Sizin 3D modellərinizdən alıcılarınız üçün onlayn təqdimata — dörd addımda.</h2>
+      <p class="lead">Siz artıq hazırladığınız 3D materialları təqdim edirsiniz, texniki işi biz görürük. Nəticədə alıcılarınızla paylaşa biləcəyiniz, brauzerdə açılan premium təqdimat əldə edirsiniz.</p>
+    </div>
+    <div class="how-line"></div>
+    <ol class="how">
+      <li class="rv"><h3>Hazır 3D modellərin təqdim edilməsi</h3><p>Eksteryer, interyer, mərtəbə planları, ərazi modeli və teksturalar 3ds Max və ya uyğun formatda təhvil verilir.</p><span class="tag">Sizdən</span></li>
+      <li class="rv"><h3>Modellərin optimallaşdırılması</h3><p>Geometriya yoxlanılır, poliqonlar və teksturalar vebdə yüngül yüklənmək üçün emal olunur — vizual keyfiyyət mümkün qədər qorunur.</p><span class="tag">Texniki emal</span></li>
+      <li class="rv"><h3>İnteraktiv 3D sistemin hazırlanması</h3><p>Bina, mərtəbə, mənzil seçimi və interyer naviqasiyası vahid 3D mühitdə qurulur və test edilir.</p><span class="tag">İnkişaf və test</span></li>
+      <li class="rv"><h3>Alıcılarınıza təqdim</h3><p>Sistem saytınıza yerləşdirilir və ya ayrıca link kimi satış komandanıza verilir — alıcılarınızla paylaşmağa hazırdır.</p><span class="tag">Təhvil</span></li>
+    </ol>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section id="funksiyalar" aria-labelledby="h-feat">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="kicker">Əsas funksiyalar</span>
+      <h2 id="h-feat">Alıcınızın bilmək istədiyi hər şey — bir onlayn təcrübədə.</h2>
+      <p class="lead">Hər funksiya alıcınızın bir sualını ofisə gəlmədən cavablandırır: bina necə görünür, mənzil harada yerləşir, içəridə məkan necədir.</p>
+    </div>
+    <div class="feat">
+      <article class="card big rv">
+        <div><span class="en">Interactive 3D Building</span><h3>İnteraktiv 3D bina</h3><p>Alıcınız kompleksinizi müxtəlif bucaqlardan fırladır, yaxınlaşdırır və ətrafla birlikdə görür — renderdəki tək kadr əvəzinə istədiyi görünüşü özü seçir.</p></div>
+        <img src="img/building.jpg" width="800" height="500" alt="İnteraktiv 3D bina modeli" loading="lazy">
+      </article>
+      <article class="card rv"><div class="ic"><svg><use href="#i-360"/></svg></div><span class="en">360° View</span><h3>360° baxış</h3><p>Məkanı istənilən istiqamətdən nəzərdən keçirmək — həm binanın ətrafında, həm otağın içində.</p></article>
+      <article class="card rv"><div class="ic"><svg><use href="#i-move"/></svg></div><span class="en">Free Navigation</span><h3>Sərbəst hərəkət</h3><p>Hazır foto nöqtələri arasında “tullanmaq” yox, 3D mühitin içində hərəkət etmək. Desktopda klik və ya WASD ilə yerimək.</p></article>
+      <article class="card rv"><div class="ic"><svg><use href="#i-layers"/></svg></div><span class="en">Floor Selection</span><h3>Mərtəbə seçimi</h3><p>Binada mərtəbəni seçin, mərtəbələr arasında bir kliklə keçin, planı üstdən və ya 3D görünüşdə açın.</p></article>
+      <article class="card rv"><div class="ic"><svg><use href="#i-plan"/></svg></div><span class="en">Apartment Selection</span><h3>Mənzil seçimi</h3><p>Mərtəbə planında mənzillərin yerləşməsi, adı və sahəsi görünür; alıcınız maraqlandığı mənzili oradan açır.</p></article>
+      <article class="card rv"><div class="ic"><svg><use href="#i-door"/></svg></div><span class="en">Interior Exploration</span><h3>İnteryer kəşfi</h3><p>Dəhliz, qonaq otağı, yataq otağı — alıcınız mənzilin içində otaqdan otağa keçir.</p></article>
+      <article class="card rv"><div class="ic"><svg><use href="#i-globe"/></svg></div><span class="en">Web-Based Experience</span><h3>Brauzerdə işləyir</h3><p>Alıcınızdan proqram yükləmək tələb olunmur: təcrübə link vasitəsilə uyğun müasir brauzerdə açılır.</p></article>
+      <article class="card rv"><div class="ic"><svg><use href="#i-code"/></svg></div><span class="en">Website Integration</span><h3>Sayta inteqrasiya</h3><p>Texniki uyğunluq əsasında sizin mövcud veb-saytınıza yerləşdirilir və ya ayrıca səhifə kimi işləyir.</p></article>
+      <article class="card rv"><div class="ic"><svg><use href="#i-present"/></svg></div><span class="en">Sales Presentation</span><h3>Satış təqdimatı</h3><p>Satış komandanız ofisdə kompüter və ya planşetdə, yaxud onlayn görüşdə alıcıya mənzili canlı göstərir.</p></article>
+    </div>
+
+    <div class="opt rv" id="elave">
+      <div class="opt-head">
+        <div><h3>Əlavə imkanlar (Optional Features)</h3><p>Aşağıdakılar standart məhsulun hissəsi deyil. Hər biri ayrıca texniki inteqrasiya və layihələndirmə tələb edir və layihə üzrə ayrıca razılaşdırılır.</p></div>
+        <span class="pill"><svg width="16" height="16"><use href="#i-info"/></svg>Əlavə inteqrasiya tələb edir</span>
+      </div>
+      <ul class="opts">
+        <li>Mənzillərin satış statusu</li>
+        <li>Dinamik qiymət göstərilməsi</li>
+        <li>Admin panel</li>
+        <li>CRM inteqrasiyası</li>
+        <li>Çoxdilli interfeys</li>
+        <li>Mənzil məlumatlarının idarə edilməsi</li>
+        <li>Analitika və istifadəçi davranışı ölçümü</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="exp" id="tecrube" aria-labelledby="h-exp">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="kicker">Virtual gəzinti</span>
+      <h2 id="h-exp">Alıcınız gələcək evinin daxilində gəzir — evdən çıxmadan.</h2>
+      <p class="lead">Dəhlizdən qonaq otağına, mətbəxdən yataq otağına qədər — alıcınız seçdiyi mənzilin daxilində sərbəst hərəkət edir. Siz isə ona layihənizi rahat və premium bir xidmət kimi təqdim edirsiniz.</p>
+    </div>
+    <div class="stage rv">
+      <img id="room-img" src="img/hall.jpg" width="800" height="500" alt="Signature mənzili, dəhliz: yataq otağına açılan qapı" loading="lazy">
+      <div class="ov">
+        <div class="room"><small>Signature · Mərtəbə 8 · 167,28 m² · demo layihə</small><span id="room-name">Dəhliz</span></div>
+        <div class="rooms" role="group" aria-label="Otaq seçin">
+          <button aria-pressed="true" data-i="0">Dəhliz</button>
+          <button aria-pressed="false" data-i="1">Qonaq otağı</button>
+          <button aria-pressed="false" data-i="2">Yataq otağı</button>
+        </div>
+      </div>
+    </div>
+    <div class="path">
+      <div class="on rv"><b>Real 3D məkan</b>Əvvəlcədən çəkilmiş foto deyil — sizin layihənizin 3D mühiti.</div>
+      <div class="rv"><b>İstənilən yerdən</b>Alıcı evdə, işdə və ya xaricdə — link olan hər yerdə.</div>
+      <div class="rv"><b>Öz tempində</b>Hara baxacağına və nə qədər qalacağına alıcı özü qərar verir.</div>
+      <div class="rv"><b>Plana qayıdış</b>Bir kliklə mərtəbə planına və binaya qayıtmaq.</div>
+    </div>
+    <div class="ctas"><a class="btn pri" href="https://demo2.trivasoft.az/" target="_blank" rel="noopener"><svg><use href="#i-play"/></svg>Demonu alıcı gözü ilə yoxlayın</a></div>
+  </div>
+</section>
+
+<!-- BENEFITS -->
+<section id="ustunlukler" aria-labelledby="h-ben">
+  <div class="wrap ben">
+    <div class="sticky rv">
+      <span class="kicker">MTK üçün dəyər</span>
+      <h2 id="h-ben">Alıcılarınıza premium xidmət — sizə müasir satış aləti.</h2>
+      <p class="lead">Evdən çıxmadan layihə ilə tanışlıq alıcınız üçün rahatlıqdır. Sizin üçün isə satış komandası, marketinq və brend üzərində eyni zamanda işləyən vasitədir.</p>
+      <div class="honest"><svg><use href="#i-info"/></svg><span>Biz satış artımına faiz və ya zəmanət vermirik. Məhsulun rolu satış prosesini daha vizual, interaktiv və məlumatlandırıcı etməkdir.</span></div>
+    </div>
+    <div class="ben-list">
+      <article class="rv"><div class="ic"><svg><use href="#i-spark"/></svg></div><div><h3>Alıcılarınıza premium xidmət</h3><p>Alıcınız layihənizi istədiyi vaxt, istədiyi yerdən, öz tempində araşdırır — ofisə gəlmədən, növbə gözləmədən. Bu, sizin müştəriyə verdiyiniz dəyərin göstəricisidir.</p></div></article>
+      <article class="rv"><div class="ic"><svg><use href="#i-door"/></svg></div><div><h3>Bina, mərtəbə, mənzil və interyer — bir linkdə</h3><p>Plan, sahə və otaqların real quruluşu bir yerdə. Alıcınız gələcək evini daha aydın təsəvvür edir və satış ofisinə layihəni artıq tanıyaraq gəlir.</p></div></article>
+      <article class="rv"><div class="ic"><svg><use href="#i-plane"/></svg></div><div><h3>Uzaqdakı alıcılara çatın</h3><p>Başqa şəhərdə və ya xaricdə yaşayan alıcılarınız layihənizi səfər etmədən, link vasitəsilə yaxından görür.</p></div></article>
+      <article class="rv"><div class="ic"><svg><use href="#i-present"/></svg></div><div><h3>Satış komandanız üçün güclü alət</h3><p>Əməkdaşlarınız mənzili sözlə təsvir etmək əvəzinə ofisdə və ya onlayn görüşdə canlı göstərir, alıcının suallarına məkanın içində cavab verir.</p></div></article>
+      <article class="rv"><div class="ic"><svg><use href="#i-ad"/></svg></div><div><h3>Reklamınıza əlavə dəyər</h3><p>Kampaniyadan gələn ziyarətçi statik səhifə əvəzinə layihənizin interaktiv təqdimatına düşür.</p></div></article>
+      <article class="rv"><div class="ic"><svg><use href="#i-building"/></svg></div><div><h3>Developer brendinin innovativ obrazı</h3><p>İnteraktiv təqdimat şirkətin müştəri təcrübəsinə verdiyi önəmi göstərir. Texniki uyğunluq olduqda eyni infrastruktur növbəti layihələrdə də tətbiq edilə bilər.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- COMPARISON -->
+<section class="mist" id="muqayise" aria-labelledby="h-cmp">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="kicker">Müqayisə</span>
+      <h2 id="h-cmp">Ənənəvi təqdimatın yanında yeni bir qat.</h2>
+      <p class="lead">Render, video və maket öz rolunu oynamağa davam edir. İnteraktiv 3D onlara alıcının özünün idarə etdiyi təcrübəni əlavə edir.</p>
+    </div>
+    <div class="cmp rv" role="table" aria-label="Ənənəvi və interaktiv 3D təqdimatın müqayisəsi">
+      <div class="cmp-row h" role="row"><div class="l" role="columnheader">Ənənəvi təqdimat</div><div class="m" aria-hidden="true"></div><div class="r" role="columnheader">İnteraktiv 3D təqdimat</div></div>
+      <div class="cmp-row" role="row"><div class="l" role="cell">Statik renderlər</div><div class="m" aria-hidden="true"><svg><use href="#i-minus"/></svg></div><div class="r" role="cell"><svg><use href="#i-check"/></svg>Canlı interaktiv 3D mühit</div></div>
+      <div class="cmp-row" role="row"><div class="l" role="cell">Hazır video görüntülər</div><div class="m" aria-hidden="true"><svg><use href="#i-minus"/></svg></div><div class="r" role="cell"><svg><use href="#i-check"/></svg>İstifadəçinin sərbəst hərəkəti</div></div>
+      <div class="cmp-row" role="row"><div class="l" role="cell">Mərtəbə planına baxış</div><div class="m" aria-hidden="true"><svg><use href="#i-minus"/></svg></div><div class="r" role="cell"><svg><use href="#i-check"/></svg>Mərtəbə və mənzil seçimi</div></div>
+      <div class="cmp-row" role="row"><div class="l" role="cell">İnteryer şəkilləri</div><div class="m" aria-hidden="true"><svg><use href="#i-minus"/></svg></div><div class="r" role="cell"><svg><use href="#i-check"/></svg>Mənzilin daxilində virtual gəzinti</div></div>
+      <div class="cmp-row" role="row"><div class="l" role="cell">Satış əməkdaşının izahı</div><div class="m" aria-hidden="true"><svg><use href="#i-minus"/></svg></div><div class="r" role="cell"><svg><use href="#i-check"/></svg>Vizual və interaktiv nümayiş</div></div>
+      <div class="cmp-row" role="row"><div class="l" role="cell">Məhdud baxış bucaqları</div><div class="m" aria-hidden="true"><svg><use href="#i-minus"/></svg></div><div class="r" role="cell"><svg><use href="#i-check"/></svg>3D mühitdə müxtəlif baxış bucaqları</div></div>
+    </div>
+    <p class="cmp-foot rv">Ən güclü təqdimat ikisinin birləşməsidir: renderlər və video reklamda diqqət çəkir, interaktiv 3D isə marağı ətraflı araşdırmaya çevirir.</p>
+  </div>
+</section>
+
+<!-- USE CASES -->
+<section class="dark" id="istifade" aria-labelledby="h-use">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="kicker">İstifadə sahələri</span>
+      <h2 id="h-use">Alıcınız harada olursa olsun — layihəniz onun yanındadır.</h2>
+    </div>
+    <div class="uses">
+      <article class="rv"><div class="ic"><svg><use href="#i-globe"/></svg></div><h3>Sizin rəsmi saytınız</h3><p>Layihə səhifənizdə alıcılarınız üçün interaktiv bölmə.</p></article>
+      <article class="rv"><div class="ic"><svg><use href="#i-office"/></svg></div><h3>Satış ofisiniz</h3><p>Böyük ekranda alıcı ilə birlikdə layihəni gəzmək.</p></article>
+      <article class="rv"><div class="ic"><svg><use href="#i-tablet"/></svg></div><h3>Planşet və kompüter</h3><p>Görüşlərdə, sərgilərdə və tikinti meydançasında təqdimat.</p></article>
+      <article class="rv"><div class="ic"><svg><use href="#i-ad"/></svg></div><h3>Rəqəmsal reklam</h3><p>Kampaniyalarınızdan gələn alıcıları interaktiv təqdimata yönləndirmək.</p></article>
+      <article class="rv"><div class="ic"><svg><use href="#i-plane"/></svg></div><h3>Məsafədən satış</h3><p>Başqa şəhərdə və xaricdə yaşayan alıcılarınıza link göndərmək.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- TECH PROCESS -->
+<section id="texniki" aria-labelledby="h-tech">
+  <div class="wrap tech">
+    <div class="sticky rv">
+      <span class="kicker">Texniki proses</span>
+      <h2 id="h-tech">Modelin auditindən yekun təhvilə qədər.</h2>
+      <p class="lead">Hər mərhələnin məqsədi eynidir: vizual keyfiyyəti qoruyaraq sistemin müxtəlif cihazlarda stabil işləməsi.</p>
+      <div class="frame"><div class="bar"><i></i><i></i><i></i><span>demo2.trivasoft.az</span></div><img src="img/plan3d.jpg" width="800" height="500" alt="Mərtəbə planının 3D görünüşü" loading="lazy"></div>
+    </div>
+    <ol class="tl">
+      <li class="rv"><span class="k">1</span><div><b>3D model audit</b><p>Təqdim edilən faylların formatı, strukturu və vebə uyğunluğu ilkin mərhələdə yoxlanılır; çatışmazlıqlar barədə əvvəlcədən məlumat verilir.</p></div></li>
+      <li class="rv"><span class="k">2</span><div><b>Model optimizasiyası</b><p>Lazımsız poliqonlar azaldılır, geometriya təmizlənir — model brauzerdə daha sürətli yüklənir.</p></div></li>
+      <li class="rv"><span class="k">3</span><div><b>Material və tekstura emalı</b><p>Materiallar veb mühitinə uyğunlaşdırılır, işıqlandırma tənzimlənir, yaddaş istifadəsi optimallaşdırılır.</p></div></li>
+      <li class="rv"><span class="k">4</span><div><b>İnteraktiv 3D mühitin qurulması</b><p>Bina, ərazi və kamera idarəsi — fırlatma, yaxınlaşdırma, baxış bucaqları.</p></div></li>
+      <li class="rv"><span class="k">5</span><div><b>Mərtəbə və mənzil seçimi</b><p>Mərtəbə planları, mənzil nömrələri/adları, otaq sayı və sahə məlumatlarının bağlanması.</p></div></li>
+      <li class="rv"><span class="k">6</span><div><b>İnteryer naviqasiyası</b><p>Mənzil daxilində hərəkət, otaqlar arası keçid və 360° baxışın qurulması.</p></div></li>
+      <li class="rv"><span class="k">7</span><div><b>Brauzer uyğunluğu</b><p>Əsas müasir brauzerlərdə və razılaşdırılmış cihaz növlərində yoxlama.</p></div></li>
+      <li class="rv"><span class="k">8</span><div><b>Performans testləri</b><p>Yüklənmə və işləmə stabilliyi yoxlanılır. Nəticə cihazın qrafik imkanlarından asılı olaraq fərqlənə bilər.</p></div></li>
+      <li class="rv"><span class="k">9</span><div><b>Yekun təhvil</b><p>Sistemin sayta yerləşdirilməsi və ya təqdimat linkinin təhvili.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="mist" id="suallar" aria-labelledby="h-faq">
+  <div class="wrap faq">
+    <div class="rv">
+      <span class="kicker">FAQ</span>
+      <h2 id="h-faq">Tez-tez verilən suallar</h2>
+      <p class="lead">Cavab tapmadığınız sual varsa, layihəniz haqqında yazın — texniki imkanları birlikdə dəyərləndirək.</p>
+    </div>
+    <div>
+      <details><summary>Sistem necə hazırlanır?</summary><div class="a"><p>Siz hazır 3D modelləri təqdim edirsiniz. Biz onları audit edir, veb üçün optimallaşdırır, interaktiv 3D mühitə — bina, mərtəbə, mənzil və interyer naviqasiyası ilə — çevirir, test edir və saytınıza və ya ayrıca təqdimat linkinə inteqrasiya edirik.</p></div></details>
+      <details><summary>Alıcılarımız sistemə necə daxil olur?</summary><div class="a"><p>Sistem ya saytınızda yerləşir, ya da siz alıcıya ayrıca link göndərirsiniz. Alıcı linki uyğun müasir brauzerdə açır — heç bir proqram yükləməsi tələb olunmur. Demo layihədə olduğu kimi, binadan interyerə qədər bütün yolu özü keçir.</p></div></details>
+      <details><summary>MTK hansı faylları təqdim etməlidir?</summary><div class="a"><ul><li>3ds Max və ya uyğun formatda 3D modellər</li><li>Binanın eksteryer modeli</li><li>Mənzillərin interyer modelləri</li><li>Mərtəbə planları</li><li>Ərazi və landşaft modelləri</li><li>Teksturalar və material məlumatları</li><li>Mənzil və layihə haqqında əlavə məlumatlar</li></ul><p>Dəqiq tələblər ilkin audit zamanı layihəyə uyğun müəyyənləşdirilir.</p></div></details>
+      <details><summary>3D modelləşdirmə xidmətə daxildirmi?</summary><div class="a"><p>Xeyr. Standart paketə sıfırdan 3D modelləşdirmə daxil deyil — sifarişçi hazır modelləri təqdim edir. Modellərin texniki uyğunluğu işə başlamazdan əvvəl yoxlanılır.</p></div></details>
+      <details><summary>Sistem mobil telefonda işləyirmi?</summary><div class="a"><p>Sistem veb əsaslıdır və müasir mobil brauzerlərdə açıla bilər. Lakin 3D performans cihazın qrafik imkanlarından, yaddaşından və modellərin həcmindən asılıdır, ona görə bütün cihazlarda eyni təcrübə olacağını iddia etmirik. Optimallaşdırma mərhələsi məhz bu fərqi azaltmağa yönəlib; hədəf cihazlar layihə üzrə razılaşdırılır və test edilir.</p></div></details>
+      <details><summary>Mövcud veb-sayta inteqrasiya etmək mümkündürmü?</summary><div class="a"><p>Bəli, texniki uyğunluq əsasında. Sistem saytınızın bir səhifəsinə yerləşdirilə və ya ayrıca link kimi istifadə edilə bilər. İnteqrasiya üsulu saytınızın texniki quruluşuna görə müəyyənləşdirilir.</p></div></details>
+      <details><summary>Mənzillərin satış statusunu sistemdə göstərmək mümkündürmü?</summary><div class="a"><p>Bu standart funksiya deyil. Satış statusu, qiymət və digər dinamik məlumatlar yalnız müvafiq məlumat bazası, admin panel və ya CRM inteqrasiyası qurulduqda real vaxtda göstərilə bilər. Bu, ayrıca layihələndirmə tələb edən əlavə işdir.</p></div></details>
+      <details><summary>Layihənin hazırlanması nə qədər vaxt aparır?</summary><div class="a"><p>Müddət modellərin həcmindən və keyfiyyətindən, mənzil tiplərinin sayından və tələb olunan əlavə funksiyalardan asılıdır. Ona görə ümumi rəqəm vermirik: 3D materiallarınızın ilkin auditindən sonra konkret iş planı və təqvim təqdim olunur.</p></div></details>
+      <details><summary>Sistemə sonradan dəyişiklik etmək mümkündür?</summary><div class="a"><p>Bəli. Dəyişikliyin həcmi — məsələn, yeni mənzil tipi, interyerdə dəyişiklik və ya məlumatların yenilənməsi — onun necə və hansı şərtlərlə həyata keçiriləcəyini müəyyən edir. Model dəyişiklikləri adətən yenidən optimallaşdırma tələb edir.</p></div></details>
+      <details><summary>Hosting və server xərcləri necə hesablanır?</summary><div class="a"><p>Xərclər modellərin ümumi həcmindən, gözlənilən ziyarətçi sayından və seçilən hosting variantından (öz serveriniz və ya ayrıca hosting) asılıdır. Bu səbəbdən fərdi hesablanır və layihə müzakirəsi zamanı aydınlaşdırılır.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA + CONTACT -->
+<section class="final" id="elaqe" aria-labelledby="h-final">
+  <div class="wrap final-grid">
+    <div class="rv">
+      <span class="kicker">Növbəti addım</span>
+      <h2 id="h-final">Alıcılarınıza layihənizi evdən çıxmadan kəşf etmək imkanı verin.</h2>
+      <p class="lead">Hazır 3D modellərinizi alıcılarınız üçün premium onlayn təcrübəyə çevirək. Demo ilə tanış olun və layihəniz üçün texniki imkanları müzakirə edək.</p>
+      <div class="ctas">
+        <a class="btn pri" href="https://demo2.trivasoft.az/" target="_blank" rel="noopener"><svg><use href="#i-play"/></svg>Canlı Demoya bax</a>
+        <a class="btn sec" href="#form-ad">Bizimlə əlaqə saxla<svg><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="facts">
+        <div><svg><use href="#i-check"/></svg>Hazır 3D modelləriniz əsasında hazırlanır</div>
+        <div><svg><use href="#i-check"/></svg>İlkin texniki audit ilə başlayır</div>
+        <div><svg><use href="#i-check"/></svg>Saytınıza inteqrasiya və ya alıcılarınıza göndərəcəyiniz ayrıca link</div>
+      </div>
+    </div>
+
+    <form id="lead" class="rv" novalidate data-endpoint="" aria-labelledby="form-title">
+      <h3 id="form-title">Təqdimat üçün müraciət</h3>
+      <p class="sub">Layihəniz haqqında qısa məlumat verin, texniki imkanları müzakirə edək.</p>
+      <div class="fg">
+        <div class="f"><label for="form-ad">Ad və soyad</label><input id="form-ad" name="name" autocomplete="name" required><span class="err" id="e-ad"></span></div>
+        <div class="f"><label for="form-sirket">Şirkət adı</label><input id="form-sirket" name="company" autocomplete="organization" required><span class="err" id="e-sirket"></span></div>
+        <div class="f"><label for="form-tel">Telefon</label><input id="form-tel" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+994" required><span class="err" id="e-tel"></span></div>
+        <div class="f"><label for="form-email">E-mail</label><input id="form-email" name="email" type="email" autocomplete="email" required><span class="err" id="e-email"></span></div>
+        <div class="f w"><label for="form-layihe">Layihə haqqında qısa məlumat <span class="o">(istəyə görə)</span></label><textarea id="form-layihe" name="project" placeholder="Məsələn: layihənin adı, bina sayı, 3D modellərin hazır olma vəziyyəti"></textarea></div>
+      </div>
+      <button class="btn pri" type="submit">Müraciəti göndər<svg><use href="#i-arrow"/></svg></button>
+      <div class="msg" id="msg" role="status" aria-live="polite"></div>
+      <p class="priv">Məlumatlarınız yalnız müraciətinizə cavab vermək üçün istifadə olunur.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="logo" href="#top"><svg aria-hidden="true"><use href="#mark"/></svg>trivasoft</a>
+    <nav aria-label="Alt naviqasiya">
+      <a href="#hell">Həll</a><a href="#funksiyalar">Funksiyalar</a><a href="#muqayise">Müqayisə</a><a href="#suallar">Suallar</a><a href="https://demo2.trivasoft.az/" target="_blank" rel="noopener">Canlı Demo</a>
+    </nav>
+    <span>© <span id="yr">2026</span> Trivasoft · Interactive 3D Real Estate Experience</span>
+  </div>
+</footer>
+
+<script>
+{
+  // mobile menu
+  const bg = document.getElementById('burger'), menu = document.getElementById('menu');
+  bg.addEventListener('click', () => { const o = menu.classList.toggle('open'); bg.setAttribute('aria-expanded', o); });
+  menu.addEventListener('click', e => { if (e.target.tagName === 'A') { menu.classList.remove('open'); bg.setAttribute('aria-expanded', false); } });
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  // solution tabs
+  const tabs = [...document.querySelectorAll('.tab')], vp = document.getElementById('vp');
+  const pick = t => {
+    tabs.forEach(x => x.setAttribute('aria-selected', x === t));
+    vp.style.opacity = 0;
+    setTimeout(() => { vp.src = t.dataset.img; vp.alt = t.dataset.alt; vp.style.opacity = 1; }, 180);
+  };
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', () => pick(t));
+    t.addEventListener('keydown', e => {
+      const d = e.key === 'ArrowDown' || e.key === 'ArrowRight' ? 1 : e.key === 'ArrowUp' || e.key === 'ArrowLeft' ? -1 : 0;
+      if (d) { e.preventDefault(); const n = tabs[(i + d + tabs.length) % tabs.length]; n.focus(); pick(n); }
+    });
+  });
+
+  // room switcher
+  const rooms = [
+    { n: 'Dəhliz', img: 'img/hall.jpg', alt: 'Signature mənzili, dəhliz: yataq otağına açılan qapı' },
+    { n: 'Qonaq otağı', img: 'img/living.jpg', alt: 'Qonaq otağı: divan, mərmər jurnal masası və şəhərə baxan geniş pəncərələr' },
+    { n: 'Yataq otağı', img: 'img/bedroom.jpg', alt: 'Yataq otağı: geniş çarpayı, divar tabloları və panoram pəncərə' }
+  ];
+  const rb = [...document.querySelectorAll('.rooms button')], ri = document.getElementById('room-img'), rn = document.getElementById('room-name');
+  rooms.forEach(r => { const p = new Image(); p.src = r.img; });
+  rb.forEach(b => b.addEventListener('click', () => {
+    const r = rooms[+b.dataset.i];
+    rb.forEach(x => x.setAttribute('aria-pressed', x === b));
+    ri.style.opacity = 0;
+    setTimeout(() => { ri.src = r.img; ri.alt = r.alt; rn.textContent = r.n; ri.style.opacity = 1; }, 200);
+  }));
+
+  // reveal on scroll
+  const els = document.querySelectorAll('.rv');
+  if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+    els.forEach(el => io.observe(el));
+  } else els.forEach(el => el.classList.add('in'));
+
+  // only one FAQ open at a time
+  const ds = document.querySelectorAll('details');
+  ds.forEach(d => d.addEventListener('toggle', () => { if (d.open) ds.forEach(o => o !== d && (o.open = false)); }));
+
+  // contact form — ready for a backend: set data-endpoint on the form to a URL that accepts JSON POST
+  const f = document.getElementById('lead'), msg = document.getElementById('msg');
+  const rules = [
+    ['form-ad', 'e-ad', v => v.trim().length >= 3 || 'Ad və soyadınızı yazın.'],
+    ['form-sirket', 'e-sirket', v => v.trim().length >= 2 || 'Şirkət adını yazın.'],
+    ['form-tel', 'e-tel', v => /^[+\d][\d\s()-]{6,}$/.test(v.trim()) || 'Düzgün telefon nömrəsi yazın.'],
+    ['form-email', 'e-email', v => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim()) || 'Düzgün e-mail ünvanı yazın.']
+  ];
+  const check = (focus = true) => {
+    let ok = true;
+    rules.forEach(([id, eid, fn]) => {
+      const el = document.getElementById(id), r = fn(el.value);
+      const bad = r !== true;
+      el.setAttribute('aria-invalid', bad);
+      el.setAttribute('aria-describedby', eid);
+      document.getElementById(eid).textContent = bad ? r : '';
+      if (bad && ok) { if (focus) el.focus(); ok = false; }
+    });
+    return ok;
+  };
+  const show = (cls, html) => { msg.className = 'msg show ' + cls; msg.innerHTML = html; };
+  const data = () => Object.fromEntries(new FormData(f).entries());
+  const asText = d => `Ad və soyad: ${d.name}\nŞirkət: ${d.company}\nTelefon: ${d.phone}\nE-mail: ${d.email}\nLayihə: ${d.project || '-'}`;
+
+  f.addEventListener('submit', async e => {
+    e.preventDefault();
+    if (!check()) return;
+    const d = data(), ep = f.dataset.endpoint;
+    if (!ep) {
+      show('warn', '<b>Müraciət göndərilmədi.</b> Form hələ server xidmətinə qoşulmayıb, ona görə məlumatlarınız heç yerə ötürülməyib. Mətni kopyalayıb Trivasoft-a birbaşa göndərə bilərsiniz.<br><button type="button" id="cp">Mətni kopyala</button>');
+      document.getElementById('cp').addEventListener('click', async ev => {
+        try { await navigator.clipboard.writeText(asText(d)); ev.target.textContent = 'Kopyalandı'; }
+        catch { ev.target.textContent = 'Kopyalamaq alınmadı'; }
+      });
+      return;
+    }
+    const btn = f.querySelector('[type=submit]');
+    btn.disabled = true;
+    try {
+      const r = await fetch(ep, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(d) });
+      if (!r.ok) throw new Error(r.status);
+      show('ok', '<b>Müraciətiniz qəbul edildi.</b> Komandamız tezliklə sizinlə əlaqə saxlayacaq.');
+      f.reset();
+    } catch {
+      show('warn', '<b>Göndərmə alınmadı.</b> Bir az sonra yenidən cəhd edin.');
+    } finally { btn.disabled = false; }
+  });
+  f.addEventListener('input', e => { if (e.target.getAttribute('aria-invalid') === 'true') check(false); });
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
